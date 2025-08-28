@@ -1,4 +1,3 @@
-
 import { CheckCircle } from 'lucide-react';
 import AnimatedSection from './AnimatedSection';
 
@@ -32,7 +31,7 @@ const AboutSection = () => {
                   controls
                   playsInline
                 >
-                  <source src="/lovable-uploads/Snapsave.app_-yHiEnmlWFBYBjzTY.mp4" type="video/mp4" />
+                  <source src="/lovable-uploads/apple.mp4" type="video/mp4" />
                   Your browser does not support the video tag.
                 </video>
               </div>
