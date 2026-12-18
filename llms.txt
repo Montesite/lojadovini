@@ -1,0 +1,10 @@
+# Loja do Vini
+
+> Sua loja especializada em produtos Apple em Belo Horizonte. iPhones, iPads, MacBooks e acessórios originais com garantia e suporte humanizado.
+
+- Site: https://lojadovini.com.br/
+- WhatsApp: +55 31 99324-3003
+
+## Páginas
+
+- [Início](https://lojadovini.com.br/)

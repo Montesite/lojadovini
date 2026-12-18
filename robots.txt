@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lojadovini.com.br/sitemap.xml
